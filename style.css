@@ -3,3 +3,13 @@
 .skip-link:not(:focus){clip-path:inset(50%)}
 .skip-link:focus{outline:3px solid var(--ink);outline-offset:3px}
 @media(min-width:701px){#main-content{scroll-margin-block-start:76px}}
+
+/* Product: readable source excerpt, with no shared component overrides. */
+.template-preview{padding:2.5rem 0 0}
+.template-preview .excerpt-heading{margin:.4rem 0 .75rem;font-size:clamp(1.6rem,4vw,2rem);line-height:1.2}
+.template-preview .excerpt-intro,.template-preview .excerpt-note{color:var(--muted);max-width:65ch}
+.template-preview figure{margin:1.25rem 0;padding:clamp(1rem,4vw,1.5rem);overflow-wrap:anywhere}
+.template-preview figcaption{margin-bottom:.875rem;color:var(--mint);font-size:.875rem;font-weight:700}
+.template-preview blockquote{margin:0;padding-inline-start:1rem;border-inline-start:3px solid var(--blue)}
+.template-preview blockquote p{margin:0;color:var(--ink)}
+.template-preview blockquote p+p{margin-block-start:.45rem}
