@@ -14,4 +14,4 @@
 .template-preview blockquote p{margin:0;color:var(--ink)}
 .template-preview blockquote p+p{margin-block-start:.45rem}
 
-@media(min-width:701px){#template-preview-title{scroll-margin-block-start:84px}}
+@media(min-width:701px){#template-preview-title,#file-format{scroll-margin-block-start:84px}}
