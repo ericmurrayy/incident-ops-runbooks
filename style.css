@@ -15,3 +15,7 @@
 .template-preview blockquote p+p{margin-block-start:.45rem}
 
 @media(min-width:701px){#template-preview-title,#file-format,#adapt-before-on-call-title{scroll-margin-block-start:84px}}
+
+/* Use immediate fragment jumps on Product so keyboard navigation cannot interrupt an animation. */
+html:has(#template-preview-title){scroll-behavior:auto}
+@media(max-width:700px){#template-preview-title{scroll-margin-block-start:.75rem}}
