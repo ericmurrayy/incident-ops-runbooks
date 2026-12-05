@@ -14,7 +14,7 @@
 .template-preview blockquote p{margin:0;color:var(--ink)}
 .template-preview blockquote p+p{margin-block-start:.45rem}
 
-@media(min-width:701px){#template-preview-title,#file-format,#adapt-before-on-call-title,#rollout-card-08{scroll-margin-block-start:84px}}
+@media(min-width:701px){#template-preview-title,#file-format,#adapt-before-on-call-title,#rollout-card-08,#incident-timeline-log{scroll-margin-block-start:84px}}
 
 /* Use immediate fragment jumps on Product so keyboard navigation cannot interrupt an animation. */
 html:has(#template-preview-title){scroll-behavior:auto}
