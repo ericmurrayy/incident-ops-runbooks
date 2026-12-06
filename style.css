@@ -19,3 +19,5 @@
 /* Use immediate fragment jumps on Product so keyboard navigation cannot interrupt an animation. */
 html:has(#template-preview-title){scroll-behavior:auto}
 @media(max-width:700px){#template-preview-title{scroll-margin-block-start:.75rem}}
+/* Clear high-contrast keyboard focus ring across links and buttons. */
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:6px}
