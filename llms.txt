@@ -7,7 +7,7 @@ Key facts:
 - Delivered as a ZIP containing eight editable Markdown (.md) templates (01 through 08).
 - The templates are general operational starting points, not monitoring software, automated paging, managed incident response, legal or compliance advice, or a certification.
 - Requires pre-incident adaptation: example roles, deadlines, alerts, placeholder commands, and mitigation sequences must be adapted to your team's specific services, prerequisites, permissions, and escalation paths before use; do not copy untested commands into production.
-- Delivery and non-instant support: delivered via digital download after checkout; save order details and receipt for records; support and delivery questions can be directed to the seller address.
+- Delivery: delivered via digital download after checkout; save order details and receipt for records.
 - Refund policy: if the files cannot be delivered or downloaded, will not open in the software named on the product page, or materially differ from the description, ask within 30 days of purchase for a corrected file or full refund. Not refunded simply because files are no longer wanted once downloaded.
 
 ## Templates included
