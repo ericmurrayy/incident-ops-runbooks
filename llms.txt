@@ -1,0 +1,31 @@
+# Incident Ops Runbook Pack
+
+> A practical pack of eight editable Markdown templates for small engineering and on-call teams covering incident response, severity classification, on-call handoffs, communications, timeline logging, postmortems, per-service runbooks, and rollout. $29.00 one-time purchase for single-team use. Operated by Trade Teardown — Eric Murray, 331 Boston Rd, Chelmsford, MA 01824.
+
+Key facts:
+- One-time price of $29.00 USD for a single-team license; you may edit the templates for internal team use, but not resell, redistribute, or offer them as a standalone product.
+- Delivered as a ZIP containing eight editable Markdown (.md) templates (01 through 08).
+- The templates are general operational starting points, not monitoring software, automated paging, managed incident response, legal or compliance advice, or a certification.
+- Requires pre-incident adaptation: example roles, deadlines, alerts, placeholder commands, and mitigation sequences must be adapted to your team's specific services, prerequisites, permissions, and escalation paths before use; do not copy untested commands into production.
+- Delivery and non-instant support: delivered via digital download after checkout; save order details and receipt for records; support and delivery questions can be directed to the seller address.
+- Refund policy: if the files cannot be delivered or downloaded, will not open in the software named on the product page, or materially differ from the description, ask within 30 days of purchase for a corrected file or full refund. Not refunded simply because files are no longer wanted once downloaded.
+
+## Templates included
+- 01 · Incident response runbook: declare, assign roles, triage, mitigate, diagnose, and close; replace example mitigation order with reviewed actions and approval paths.
+- 02 · Severity matrix: SEV1–SEV4 definitions with editable acknowledgement and update expectations; agree who can adjust severity and record reasons.
+- 03 · On-call handoff checklist: shift changes and in-progress incident transfer checklist with incoming acknowledgement and escalation prompts.
+- 04 · Incident comms templates: copy-and-adapt internal declarations, status updates, and external wording.
+- 05 · Incident timeline log: timestamped log for decisions, observations, and actions in UTC; mark unverified times unknown rather than guessing.
+- 06 · Blameless postmortem: impact, contributing conditions, learning, and action items with owners and dates; uses verified timeline evidence.
+- 07 · Per-service runbook: alert examples, dashboards, first actions, rollback notes, and guardrails; an alert is a signal to investigate, not an automated safety check.
+- 08 · First-30-days rollout: four-week adoption checklist and tabletop walkthrough prompts.
+
+## Main pages
+- [Home](https://ericmurrayy.github.io/incident-ops-runbooks/): overview of the incident runbook pack and starting structure
+- [What is included](https://ericmurrayy.github.io/incident-ops-runbooks/product.html): detailed breakdown of all eight templates, adaptation guidance before on-call rotations, and one-team license terms
+- [FAQ](https://ericmurrayy.github.io/incident-ops-runbooks/faq.html): file formats, team licensing, tool differences, and adaptation advice
+- [About](https://ericmurrayy.github.io/incident-ops-runbooks/about.html): purpose of the toolkit, operational approach, and scope boundaries
+- [Delivery and seller details](https://ericmurrayy.github.io/incident-ops-runbooks/contact.html): ZIP download guidance, receipt records, and seller mailing address
+- [Refunds](https://ericmurrayy.github.io/incident-ops-runbooks/refund.html): 30-day policy for download, opening, or material description issues
+- [Terms](https://ericmurrayy.github.io/incident-ops-runbooks/terms.html): single-team license, download terms, disclaimers, and seller contact
+- [Privacy](https://ericmurrayy.github.io/incident-ops-runbooks/privacy.html): order information handling, payment processing, and data retention policies
